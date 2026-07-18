@@ -1,2 +1,54 @@
-# Quiz-on-underwater-Atlantis
-Author's historical and educational quiz "Underwater Atlantis of China". The project introduces the history of the sunken city of Shi Cheng through five interactive questions. The format is designed for social media and combines storytelling, cultural tourism, historical facts and modern visual design.
+# Подводная Атлантида Китая
+
+Интерактивный квиз о затопленном городе **Ши Чэн** (Город Льва) под озером Цяньдао — «китайской Атлантиде».
+
+5 вопросов → один из трёх характеров:
+
+| Тип | Результат |
+|-----|-----------|
+| `diver` | Дайвер-исследователь |
+| `keeper` | Хранитель преданий |
+| `maker` | Свидетель прогресса |
+
+Квиз самодостаточный: HTML + CSS + JS в одном блоке, без зависимостей и сборки. Подходит для локального просмотра, своего сайта, WordPress и Дзена.
+
+## Структура
+
+```
+├── index.html   — демо-страница (откройте в браузере)
+├── квиз.html    — готовый блок для вставки на сайт / в CMS
+├── LICENSE      — MIT
+└── package.json — метаданные и локальный просмотр (опционально)
+```
+
+## Как открыть
+
+**Вариант 1.** Дважды щёлкните по `index.html` или откройте файл в браузере.
+
+**Вариант 2.** Локальный сервер (если установлен [Node.js](https://nodejs.org/)):
+
+```bash
+npm start
+```
+
+Откроется адрес вроде `http://localhost:4173`.
+
+## Вставка на сайт
+
+1. Откройте `квиз.html`.
+2. Скопируйте содержимое целиком (разметка + `<style>` + `<script>`).
+3. Вставьте в HTML-блок записи (WordPress: «Произвольный HTML», Дзен: HTML-виджет и т.п.).
+
+Стили изолированы префиксом `atl-quiz`, скрипт обёрнут в IIFE — не конфликтует с темой сайта.
+
+## Редактирование
+
+Вопросы и результаты лежат в массиве `questions` и объекте `results` внутри `<script>` в обоих файлах. Если меняете тексты — обновите и `index.html`, и `квиз.html`, чтобы демо и вставка совпадали.
+
+## Лицензия
+
+MIT — см. [LICENSE](LICENSE).
+
+## Публикация на GitHub
+
+Если Git ещё не установлен — краткая инструкция в [PUBLISH.md](PUBLISH.md).

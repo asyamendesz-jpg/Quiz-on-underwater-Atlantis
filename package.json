@@ -1,0 +1,18 @@
+{
+  "name": "quiz-atlantis-china",
+  "version": "1.0.0",
+  "description": "Интерактивный квиз о затопленном городе Ши Чэн — подводной Атлантиде Китая",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve -l 4173 .",
+    "preview": "npm start"
+  },
+  "keywords": [
+    "quiz",
+    "shi-cheng",
+    "qiandao",
+    "html",
+    "interactive"
+  ],
+  "license": "MIT"
+}
